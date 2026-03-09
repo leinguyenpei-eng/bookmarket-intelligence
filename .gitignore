@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data — raw files are large; only commit processed if small
+data/raw/
+data/interim/
+
+# Keep processed data if under 50MB — else use Git LFS
+# data/processed/
+
+# Reports — generated artifacts
+reports/*.png
+reports/*.html
+
+# Credentials
+.kaggle/
+*.json
+!package.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
